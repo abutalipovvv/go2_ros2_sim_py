@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>llm_navigation</name>
+  <version>0.1.0</version>
+  <description>Unitree simulation startup and future waypoint navigation interface.</description>
+  <maintainer email="maintainer@example.com">Project maintainer</maintainer>
+  <license>TODO</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>gazebo_sim</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>nav2_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>tf2_ros_py</exec_depend>
+  <exec_depend>quadropted_msgs</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
